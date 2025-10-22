@@ -1,6 +1,7 @@
 # Portfólio — Eduardo Ferla
 
 Um portfólio pessoal moderno e responsivo, desenvolvido em **HTML, CSS e JavaScript**, com seções de **Conhecimentos**, **Projetos**, **Contato** (via EmailJS) e **Orçamento**.
+**Link: https://eduardomachadoferla.github.io/Portifolio/**
 
 ## ✨ Recursos
 - Layout moderno e responsivo.
